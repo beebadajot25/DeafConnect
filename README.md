@@ -35,8 +35,8 @@ Our vision is to create a world where communication barriers for deaf individual
 
 For updates or collaboration opportunities, please reach out via:
 
-- Email: [your email]  
-- LinkedIn: [your LinkedIn URL]
+- Email: [Beebadajot@gmail.com]  
+- LinkedIn: [www.linkedin.com/in/shuaib-habeeba-dajot-bab720364]
 
 ---
 
